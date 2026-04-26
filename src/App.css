@@ -1,0 +1,30 @@
+.container {
+  width: 600px;
+  margin: auto;
+  font-family: Arial;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input, textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+button {
+  padding: 8px;
+  cursor: pointer;
+}
+.posts {
+  margin-top: 20px;
+}
+.post {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.search {
+  margin-top: 15px;
+  width: 100%;
+}
